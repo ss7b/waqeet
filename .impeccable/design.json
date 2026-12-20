@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T17:07:29Z",
+  "title": "Design System: Waqit",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Waqit Teal",
+        "canonical": "#024C4D",
+        "tonalRamp": ["#082E30", "#0A4041", "#024C4D", "#14696A", "#338987", "#70B4AA", "#B3DCD3", "#F0F7F5"]
+      },
+      "secondary": {
+        "role": "accent",
+        "displayName": "Appointment Turquoise",
+        "canonical": "#01D3B2",
+        "tonalRamp": ["#053D37", "#006C60", "#008F7D", "#00AE96", "#01D3B2", "#4CE2C9", "#A1F0E1", "#F0FCF9"]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Quiet Teal",
+        "canonical": "#0B6664",
+        "tonalRamp": ["#073533", "#084B49", "#0B6664", "#19827B", "#439D92", "#83C1B5", "#B9DFD7", "#F2F8F6"]
+      },
+      "background": {
+        "role": "background",
+        "displayName": "Cool Mist",
+        "canonical": "#F6F9F8",
+        "tonalRamp": ["#203A38", "#36514E", "#526869", "#7A8C88", "#A5B3AE", "#CDD8D3", "#EAF1EF", "#F6F9F8"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Waqit Display",
+        "purpose": "Large Arabic hero headline and main section headings."
+      },
+      "body": {
+        "displayName": "Almarai Body",
+        "purpose": "Arabic explanatory copy, navigation, buttons, and interface labels."
+      }
+    },
+    "shadows": [
+      { "name": "showcase", "value": "0 18px 48px rgba(13, 55, 53, .09), 0 2px 8px rgba(13, 55, 53, .04)", "purpose": "Separate the hero product preview from the cool-mist page." },
+      { "name": "raised-compact", "value": "0 6px 22px rgba(13, 55, 53, .07)", "purpose": "Lift the branded-site sample and commercial information sheet." },
+      { "name": "floating-action", "value": "0 7px 22px rgba(8, 67, 62, .2)", "purpose": "Give the fixed WhatsApp action enough separation from page copy." }
+    ],
+    "motion": [
+      { "name": "standard", "value": "cubic-bezier(.2, .7, .2, 1)", "purpose": "Short control and preview state transitions." },
+      { "name": "duration", "value": "180ms", "purpose": "Button hover, tab selection, and disclosure feedback." }
+    ],
+    "breakpoints": [
+      { "name": "intermediate", "value": "1080px" },
+      { "name": "mobile", "value": "760px" },
+      { "name": "compact-mobile", "value": "390px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Contact Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main WhatsApp action, with a dark icon and label on turquoise.",
+      "html": "<a class=\"ds-button-primary\" href=\"https://wa.me/966507174948\">تواصل عبر واتساب</a>",
+      "css": ".ds-button-primary{display:inline-flex;min-height:50px;align-items:center;justify-content:center;padding:0 20px;border:0;border-radius:12px;background:#01D3B2;color:#063534;font:800 14px Almarai,Tahoma,sans-serif;text-decoration:none;transition:background .18s ease,transform .18s ease}.ds-button-primary:hover{background:#34E1C5;transform:translateY(-2px)}.ds-button-primary:focus-visible{outline:3px solid #008F7D;outline-offset:4px}.ds-button-primary:active{transform:translateY(0)}"
+    },
+    {
+      "name": "Selected Preview Tab",
+      "kind": "button",
+      "refersTo": "product-tab",
+      "description": "One of the keyboard-operable site, booking, and dashboard preview selectors.",
+      "html": "<button class=\"ds-product-tab is-active\" type=\"button\" role=\"tab\" aria-selected=\"true\">موقع المنشأة</button>",
+      "css": ".ds-product-tab{min-height:40px;padding:8px 12px;border:0;border-radius:8px;background:#EEF3F1;color:#526869;font:700 12px Almarai,Tahoma,sans-serif;cursor:pointer;transition:background .18s ease,color .18s ease}.ds-product-tab.is-active{background:#fff;color:#024C4D;box-shadow:0 2px 7px rgba(20,52,48,.09)}.ds-product-tab:hover{color:#0B6664}.ds-product-tab:focus-visible{outline:3px solid #008F7D;outline-offset:3px}.ds-product-tab:active{background:#EAF1EF}"
+    },
+    {
+      "name": "Illustrative Preview Label",
+      "kind": "chip",
+      "refersTo": "preview-label",
+      "description": "Marks the sample business and its bookings as illustrative.",
+      "html": "<span class=\"ds-preview-label\"><span></span>نموذج توضيحي · بيانات تجريبية</span>",
+      "css": ".ds-preview-label{display:inline-flex;align-items:center;gap:8px;color:#526869;font:700 11px Almarai,Tahoma,sans-serif}.ds-preview-label span{width:7px;height:7px;border-radius:50%;background:#0B6664}.ds-preview-label:hover{color:#024C4D}.ds-preview-label:focus-visible{outline:3px solid #008F7D;outline-offset:3px}.ds-preview-label:active{color:#024C4D}"
+    },
+    {
+      "name": "Booking Slot",
+      "kind": "button",
+      "refersTo": "booking-slot",
+      "description": "Selectable sample booking time; selecting it changes only the local preview.",
+      "html": "<button class=\"ds-booking-slot is-selected\" type=\"button\" aria-pressed=\"true\">10:30</button>",
+      "css": ".ds-booking-slot{min-height:42px;padding:0 12px;border:1px solid #D4E0DD;border-radius:8px;background:#fff;color:#395956;font:400 12px Almarai,Tahoma,sans-serif;cursor:pointer;transition:background .18s ease,color .18s ease,border-color .18s ease}.ds-booking-slot.is-selected{border-color:#024C4D;background:#024C4D;color:#fff}.ds-booking-slot:hover{border-color:#70CBBA}.ds-booking-slot:focus-visible{outline:3px solid #008F7D;outline-offset:3px}.ds-booking-slot:active{background:#0B6664;color:#fff}"
+    },
+    {
+      "name": "Feature Surface",
+      "kind": "card",
+      "refersTo": "feature-surface",
+      "description": "A bordered feature explanation panel, using a restrained tonal surface.",
+      "html": "<article class=\"ds-feature-surface\"><h3>كل المواعيد أمامك</h3><p>راجع جدولك وتابع حالة كل موعد.</p></article>",
+      "css": ".ds-feature-surface{padding:20px;border:1px solid #D4E0DD;border-radius:14px;background:#fff;color:#163536;font-family:Almarai,Tahoma,sans-serif}.ds-feature-surface h3{margin:0 0 8px;font-size:15px}.ds-feature-surface p{margin:0;color:#526869;font-size:12px;line-height:1.9}.ds-feature-surface:hover{border-color:#9BBDB4}.ds-feature-surface:focus-visible{outline:3px solid #008F7D;outline-offset:3px}.ds-feature-surface:active{background:#F6F9F8}"
+    }
+  ],
+  "narrative": {
+    "northStar": "One clear door to every appointment.",
+    "overview": "Waqit gives each business an independent website shaped around its identity, then carries the customer from that introduction into a real booking journey. The page presents those three connected parts in a familiar SaaS order: explain the offer, show a product preview, describe the management tools, then make contact easy.\n\nThe supplied Waqit mark sets the visual voice. Deep teal carries structure and trust; turquoise marks the active choice and primary action. Almarai keeps Arabic headings and controls in one clear voice. Product previews use a neutral sample business and are labelled as illustrative. Interface chrome stays conventional so the business identity remains the most distinctive part.",
+    "keyCharacteristics": [
+      "Arabic first and right to left.",
+      "Calm, spacious, and direct.",
+      "Teal structure with turquoise action cues.",
+      "Specific product proof through HTML and CSS previews.",
+      "Clear separation between confirmed product details and illustrative data."
+    ],
+    "rules": [
+      { "name": "The Active Booking Rule", "body": "Turquoise identifies the selected slot or main action; deep teal identifies navigation and reading structure.", "section": "colors" }
+    ],
+    "dos": [
+      "Do keep the supplied Waqit logo colors as the brand anchors.",
+      "Do use Almarai for Arabic interface and marketing text.",
+      "Do label sample bookings and the sample business as illustrative.",
+      "Do keep the booking preview local to the page; it does not create a real booking.",
+      "Do use prefers-reduced-motion and a strong focus outline."
+    ],
+    "donts": [
+      "Don't add recurring subscription prices or fees without confirmed terms.",
+      "Don't present sample interface data as a customer or live Waqit account.",
+      "Don't use blue as a substitute for the supplied teal identity.",
+      "Don't add decorative gradients, glass blur, or unsupported proof claims."
+    ]
+  }
+}

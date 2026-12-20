@@ -1,0 +1,65 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --color-primary: #024C4D;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #01D3B2;
+  --color-on-secondary: #063534;
+  --color-accent: #0B6664;
+  --color-on-accent: #FFFFFF;
+  --color-background: #F6F9F8;
+  --color-foreground: #163536;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #163536;
+  --color-muted: #EAF1EF;
+  --color-muted-foreground: #526869;
+  --color-border: #D4E0DD;
+  --color-destructive: #DC2626;
+  --color-on-destructive: #FFFFFF;
+  --color-ring: #008F7D;
+  --font-heading: "Almarai", Tahoma, sans-serif;
+  --font-body: "Almarai", Tahoma, sans-serif;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+}
+
+/* === SEMANTIC === */
+:root {
+  --color-primary: #024C4D;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #01D3B2;
+  --color-on-secondary: #063534;
+  --color-accent: #0B6664;
+  --color-on-accent: #FFFFFF;
+  --color-background: #F6F9F8;
+  --color-foreground: #163536;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #163536;
+  --color-muted: #EAF1EF;
+  --color-muted-foreground: #526869;
+  --color-border: #D4E0DD;
+  --color-destructive: #DC2626;
+  --color-on-destructive: #FFFFFF;
+  --color-ring: #008F7D;
+  --font-heading: "Almarai", Tahoma, sans-serif;
+  --font-body: "Almarai", Tahoma, sans-serif;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+}
+
+/* === COMPONENTS === */
+:root {
+
+}
